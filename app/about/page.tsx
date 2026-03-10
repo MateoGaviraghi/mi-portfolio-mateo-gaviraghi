@@ -1,32 +1,40 @@
-import Image from "next/image"
-import Link from "next/link"
-import { MapPin, Calendar, Download, ArrowRight, Sparkles, Target, Zap } from "lucide-react"
-import { AnimatedSection } from "@/components/animated-section"
+import Image from "next/image";
+import Link from "next/link";
+import {
+  MapPin,
+  Calendar,
+  Download,
+  ArrowRight,
+  Sparkles,
+  Target,
+  Zap,
+} from "lucide-react";
+import { AnimatedSection } from "@/components/animated-section";
 
 const stats = [
-  { label: "Years Experience", value: "4+" },
-  { label: "Projects Completed", value: "50+" },
-  { label: "Technologies", value: "20+" },
-  { label: "Happy Clients", value: "30+" },
-]
+  { label: "Años de Experiencia", value: "4+" },
+  { label: "Proyectos Completados", value: "50+" },
+  { label: "Tecnologías", value: "20+" },
+  { label: "Clientes Satisfechos", value: "30+" },
+];
 
 const timeline = [
   {
     year: "2024",
-    title: "Senior Full Stack Developer",
-    description: "Leading complex web application projects",
+    title: "Desarrollador Full Stack Senior",
+    description: "Liderando proyectos complejos de aplicaciones web",
   },
   {
     year: "2022",
-    title: "Full Stack Developer",
-    description: "Building scalable web solutions",
+    title: "Desarrollador Full Stack",
+    description: "Construyendo soluciones web escalables",
   },
   {
     year: "2020",
-    title: "Started Coding Journey",
-    description: "Began learning web development",
+    title: "Inicio del Camino en Programación",
+    description: "Comencé a aprender desarrollo web",
   },
-]
+];
 
 export default function AboutPage() {
   return (
@@ -34,9 +42,11 @@ export default function AboutPage() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <AnimatedSection animation="fade-up" className="text-center mb-20">
-          <span className="text-primary text-sm font-medium tracking-wider uppercase">Get to know me</span>
+          <span className="text-primary text-sm font-medium tracking-wider uppercase">
+            Conóceme
+          </span>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mt-4">
-            ABOUT <span className="gradient-text">ME</span>
+            SOBRE <span className="gradient-text">MÍ</span>
           </h1>
         </AnimatedSection>
 
@@ -54,7 +64,7 @@ export default function AboutPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
               </div>
-              
+
               {/* Floating Card */}
               <div className="absolute -bottom-6 -right-6 bg-card border border-border rounded-xl p-4 shadow-2xl">
                 <div className="flex items-center gap-3">
@@ -79,33 +89,42 @@ export default function AboutPage() {
             <AnimatedSection animation="fade-left" delay={100}>
               <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 rounded-full text-primary text-sm font-medium mb-4">
                 <Sparkles className="w-4 h-4" />
-                Full Stack Developer
+                Desarrollador Full Stack
               </div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                I build digital experiences that make an impact
+                Construyo experiencias digitales que generan impacto
               </h2>
             </AnimatedSection>
 
             <AnimatedSection animation="fade-left" delay={200}>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                I'm <span className="text-foreground font-medium">Mateo Gaviraghi</span>, a passionate Full Stack Developer 
-                based in Santa Fe, Argentina. My journey in programming started with curiosity and has evolved 
-                into a dedicated career building web applications that make a difference.
+                Soy{" "}
+                <span className="text-foreground font-medium">
+                  Mateo Gaviraghi
+                </span>
+                , un apasionado Desarrollador Full Stack de Santa Fe, Argentina.
+                Mi camino en la programación comenzó con curiosidad y evolucionó
+                hacia una carrera dedicada a construir aplicaciones web que
+                marcan la diferencia.
               </p>
             </AnimatedSection>
 
             <AnimatedSection animation="fade-left" delay={300}>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                I specialize in creating complete web solutions, from elegant frontend interfaces to robust 
-                backend systems. My approach combines technical expertise with creative problem-solving 
-                to deliver exceptional results that exceed expectations.
+                Me especializo en crear soluciones web completas, desde
+                interfaces frontend elegantes hasta sistemas backend robustos.
+                Mi enfoque combina experiencia técnica con resolución creativa
+                de problemas para entregar resultados excepcionales que superan
+                las expectativas.
               </p>
             </AnimatedSection>
 
             <AnimatedSection animation="fade-left" delay={400}>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                When I'm not coding, you'll find me exploring new technologies, contributing to open-source 
-                projects, or enjoying time with friends and family while planning my next big project.
+                Cuando no estoy programando, me encontrarás explorando nuevas
+                tecnologías, contribuyendo a proyectos open-source, o
+                disfrutando tiempo con amigos y familia mientras planeo mi
+                próximo gran proyecto.
               </p>
             </AnimatedSection>
 
@@ -116,7 +135,7 @@ export default function AboutPage() {
                   href="/contact"
                   className="group inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-full transition-all duration-300 hover:bg-primary/90"
                 >
-                  Let's Talk
+                  Hablemos
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
                 <Link
@@ -124,7 +143,7 @@ export default function AboutPage() {
                   className="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-foreground font-medium rounded-full transition-all duration-300 hover:bg-secondary/80 border border-border"
                 >
                   <Download className="w-4 h-4" />
-                  Download CV
+                  Descargar CV
                 </Link>
               </div>
             </AnimatedSection>
@@ -142,7 +161,9 @@ export default function AboutPage() {
                 <span className="text-4xl md:text-5xl font-bold gradient-text">
                   {stat.value}
                 </span>
-                <p className="text-muted-foreground text-sm mt-2">{stat.label}</p>
+                <p className="text-muted-foreground text-sm mt-2">
+                  {stat.label}
+                </p>
               </div>
             ))}
           </div>
@@ -152,8 +173,12 @@ export default function AboutPage() {
         <div className="mt-24">
           <AnimatedSection animation="fade-up">
             <div className="text-center mb-16">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Career Path</span>
-              <h2 className="text-3xl md:text-5xl font-bold tracking-tight mt-4">MY JOURNEY</h2>
+              <span className="text-primary text-sm font-medium tracking-wider uppercase">
+                Trayectoria
+              </span>
+              <h2 className="text-3xl md:text-5xl font-bold tracking-tight mt-4">
+                MI CAMINO
+              </h2>
             </div>
           </AnimatedSection>
 
@@ -168,12 +193,20 @@ export default function AboutPage() {
                 delay={index * 150}
                 className="relative mb-12 last:mb-0"
               >
-                <div className={`flex items-center gap-8 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
-                  <div className={`flex-1 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} pl-8 md:pl-0`}>
+                <div
+                  className={`flex items-center gap-8 ${index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"}`}
+                >
+                  <div
+                    className={`flex-1 ${index % 2 === 0 ? "md:text-right" : "md:text-left"} pl-8 md:pl-0`}
+                  >
                     <div className="bg-card border border-border rounded-xl p-6 card-hover">
-                      <span className="text-primary font-bold text-lg">{item.year}</span>
+                      <span className="text-primary font-bold text-lg">
+                        {item.year}
+                      </span>
                       <h3 className="text-xl font-bold mt-2">{item.title}</h3>
-                      <p className="text-muted-foreground mt-2">{item.description}</p>
+                      <p className="text-muted-foreground mt-2">
+                        {item.description}
+                      </p>
                     </div>
                   </div>
                   <div className="absolute left-0 md:left-1/2 w-4 h-4 bg-primary rounded-full md:-translate-x-1/2 ring-4 ring-background" />
@@ -188,10 +221,14 @@ export default function AboutPage() {
         <AnimatedSection animation="fade-up" className="mt-24">
           <div className="bg-card border border-border rounded-2xl p-8 md:p-12 relative overflow-hidden">
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
-            
+
             <div className="text-center mb-12 relative z-10">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">Principles</span>
-              <h2 className="text-3xl md:text-5xl font-bold tracking-tight mt-4">MY PHILOSOPHY</h2>
+              <span className="text-primary text-sm font-medium tracking-wider uppercase">
+                Principios
+              </span>
+              <h2 className="text-3xl md:text-5xl font-bold tracking-tight mt-4">
+                MI FILOSOFÍA
+              </h2>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative z-10">
@@ -199,27 +236,33 @@ export default function AboutPage() {
                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:bg-primary/20 group-hover:scale-110">
                   <Target className="w-8 h-8 text-primary" />
                 </div>
-                <h4 className="text-xl font-bold mb-3">Quality First</h4>
+                <h4 className="text-xl font-bold mb-3">Calidad Primero</h4>
                 <p className="text-muted-foreground">
-                  I believe in writing clean, maintainable code that stands the test of time and scales with your business.
+                  Creo en escribir código limpio y mantenible que resista el
+                  paso del tiempo y escale con tu negocio.
                 </p>
               </div>
               <div className="text-center group">
                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:bg-primary/20 group-hover:scale-110">
                   <Sparkles className="w-8 h-8 text-primary" />
                 </div>
-                <h4 className="text-xl font-bold mb-3">User-Centric</h4>
+                <h4 className="text-xl font-bold mb-3">
+                  Centrado en el Usuario
+                </h4>
                 <p className="text-muted-foreground">
-                  Every decision I make is guided by the end user's experience, ensuring intuitive and delightful interactions.
+                  Cada decisión que tomo está guiada por la experiencia del
+                  usuario final, asegurando interacciones intuitivas y
+                  agradables.
                 </p>
               </div>
               <div className="text-center group">
                 <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition-all duration-300 group-hover:bg-primary/20 group-hover:scale-110">
                   <Zap className="w-8 h-8 text-primary" />
                 </div>
-                <h4 className="text-xl font-bold mb-3">Continuous Growth</h4>
+                <h4 className="text-xl font-bold mb-3">Crecimiento Continuo</h4>
                 <p className="text-muted-foreground">
-                  Technology evolves, and so do I. Always learning new skills and improving my craft.
+                  La tecnología evoluciona, y yo también. Siempre aprendiendo
+                  nuevas habilidades y mejorando mi oficio.
                 </p>
               </div>
             </div>
@@ -227,5 +270,5 @@ export default function AboutPage() {
         </AnimatedSection>
       </div>
     </div>
-  )
+  );
 }

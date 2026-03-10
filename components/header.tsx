@@ -1,32 +1,32 @@
-"use client"
+"use client";
 
-import Link from "next/link"
-import { usePathname } from "next/navigation"
-import { useState, useEffect } from "react"
-import { Menu, X } from "lucide-react"
-import { cn } from "@/lib/utils"
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState, useEffect } from "react";
+import { Menu, X } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "/", label: "HOME" },
-  { href: "/about", label: "ABOUT" },
-  { href: "/projects", label: "PROJECTS" },
-  { href: "/skills", label: "SKILLS" },
-  { href: "/experience", label: "EXPERIENCE" },
-  { href: "/contact", label: "CONTACT" },
-]
+  { href: "/", label: "INICIO" },
+  { href: "/about", label: "SOBRE MÍ" },
+  { href: "/projects", label: "PROYECTOS" },
+  { href: "/skills", label: "HABILIDADES" },
+  { href: "/experience", label: "EXPERIENCIA" },
+  { href: "/contact", label: "CONTACTO" },
+];
 
 export function Header() {
-  const [isOpen, setIsOpen] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
-  const pathname = usePathname()
+  const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 50)
-    }
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+      setScrolled(window.scrollY > 50);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
     <header
@@ -34,7 +34,7 @@ export function Header() {
         "fixed top-0 left-0 right-0 z-50 transition-all duration-500",
         scrolled
           ? "bg-background/95 backdrop-blur-xl border-b border-border shadow-lg"
-          : "bg-transparent"
+          : "bg-transparent",
       )}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -61,7 +61,7 @@ export function Header() {
                     "relative px-4 py-2 text-sm font-medium transition-all duration-300",
                     pathname === link.href
                       ? "text-primary"
-                      : "text-muted-foreground hover:text-foreground"
+                      : "text-muted-foreground hover:text-foreground",
                   )}
                 >
                   {link.label}
@@ -78,7 +78,7 @@ export function Header() {
             href="/contact"
             className="hidden lg:inline-flex items-center gap-2 px-6 py-2.5 bg-primary text-primary-foreground text-sm font-medium rounded-full transition-all duration-300 hover:bg-primary/90 glow-primary-hover"
           >
-            Get In Touch
+            Contáctame
           </Link>
 
           {/* Mobile Menu Button */}
@@ -91,19 +91,19 @@ export function Header() {
               <span
                 className={cn(
                   "absolute left-0 w-full h-0.5 bg-foreground transition-all duration-300",
-                  isOpen ? "top-2 rotate-45" : "top-0"
+                  isOpen ? "top-2 rotate-45" : "top-0",
                 )}
               />
               <span
                 className={cn(
                   "absolute left-0 top-2 w-full h-0.5 bg-foreground transition-all duration-300",
-                  isOpen ? "opacity-0" : "opacity-100"
+                  isOpen ? "opacity-0" : "opacity-100",
                 )}
               />
               <span
                 className={cn(
                   "absolute left-0 w-full h-0.5 bg-foreground transition-all duration-300",
-                  isOpen ? "top-2 -rotate-45" : "top-4"
+                  isOpen ? "top-2 -rotate-45" : "top-4",
                 )}
               />
             </div>
@@ -114,7 +114,7 @@ export function Header() {
         <div
           className={cn(
             "lg:hidden overflow-hidden transition-all duration-500",
-            isOpen ? "max-h-[400px] pb-6" : "max-h-0"
+            isOpen ? "max-h-[400px] pb-6" : "max-h-0",
           )}
         >
           <ul className="flex flex-col gap-2 pt-4 border-t border-border">
@@ -130,7 +130,7 @@ export function Header() {
                     "block py-3 text-lg font-medium transition-colors duration-200",
                     pathname === link.href
                       ? "text-primary"
-                      : "text-muted-foreground hover:text-foreground"
+                      : "text-muted-foreground hover:text-foreground",
                   )}
                   onClick={() => setIsOpen(false)}
                 >
@@ -144,10 +144,10 @@ export function Header() {
             className="mt-4 w-full flex items-center justify-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-full"
             onClick={() => setIsOpen(false)}
           >
-            Get In Touch
+            Contáctame
           </Link>
         </div>
       </div>
     </header>
-  )
+  );
 }

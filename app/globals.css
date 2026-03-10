@@ -1,5 +1,5 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
+@import "tailwindcss";
+@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -10,25 +10,25 @@
   --card-foreground: #fafafa;
   --popover: #141414;
   --popover-foreground: #fafafa;
-  --primary: #e85d04;
-  --primary-foreground: #fafafa;
+  --primary: #01d0bb;
+  --primary-foreground: #0a0a0a;
   --secondary: #1a1a1a;
   --secondary-foreground: #fafafa;
   --muted: #262626;
   --muted-foreground: #a3a3a3;
-  --accent: #e85d04;
-  --accent-foreground: #fafafa;
+  --accent: #01d0bb;
+  --accent-foreground: #0a0a0a;
   --destructive: #dc2626;
   --destructive-foreground: #fafafa;
   --border: #262626;
   --input: #262626;
-  --ring: #e85d04;
+  --ring: #01d0bb;
   --radius: 0.5rem;
 }
 
 @theme inline {
-  --font-sans: 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -83,7 +83,7 @@
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #e85d04;
+  background: #01d0bb;
 }
 
 /* Marquee Animation */
@@ -102,7 +102,7 @@
 
 /* Gradient Text */
 .gradient-text {
-  background: linear-gradient(135deg, #e85d04 0%, #f97316 100%);
+  background: linear-gradient(135deg, #01d0bb 0%, #2dd4bf 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -110,11 +110,11 @@
 
 /* Glow Effects */
 .glow-primary {
-  box-shadow: 0 0 20px rgba(232, 93, 4, 0.3);
+  box-shadow: 0 0 20px rgba(1, 208, 187, 0.3);
 }
 
 .glow-primary-hover:hover {
-  box-shadow: 0 0 30px rgba(232, 93, 4, 0.5);
+  box-shadow: 0 0 30px rgba(1, 208, 187, 0.5);
 }
 
 /* Card Hover Effects */
@@ -156,7 +156,8 @@
 
 /* Floating Animation */
 @keyframes float {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0px);
   }
   50% {
@@ -201,13 +202,13 @@
 }
 
 .line-animate::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 0;
   width: 0;
   height: 2px;
-  background: #e85d04;
+  background: #01d0bb;
   transition: width 0.4s ease;
 }
 

@@ -1,66 +1,84 @@
-import Image from "next/image"
-import Link from "next/link"
-import { ArrowRight, ArrowUpRight, Code2, Database, Cloud, Palette, Play, Github, ExternalLink } from "lucide-react"
-import { SkillsMarquee } from "@/components/skills-marquee"
-import { AnimatedSection } from "@/components/animated-section"
+import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Code2,
+  Database,
+  Cloud,
+  Palette,
+  Play,
+  Github,
+  ExternalLink,
+} from "lucide-react";
+import { SkillsMarquee } from "@/components/skills-marquee";
+import { AnimatedSection } from "@/components/animated-section";
 
 const services = [
   {
     number: "01",
-    title: "FRONTEND DEVELOPMENT",
-    description: "Building modern, responsive and interactive user interfaces using React, Next.js and cutting-edge web technologies.",
+    title: "DESARROLLO FRONTEND",
+    description:
+      "Construyendo interfaces de usuario modernas, responsivas e interactivas usando React, Next.js y tecnologías web de vanguardia.",
     icon: Palette,
   },
   {
     number: "02",
-    title: "BACKEND DEVELOPMENT",
-    description: "Creating robust server-side applications, RESTful APIs and scalable architectures with Node.js and Python.",
+    title: "DESARROLLO BACKEND",
+    description:
+      "Creando aplicaciones del lado del servidor robustas, APIs RESTful y arquitecturas escalables con Node.js y Python.",
     icon: Code2,
   },
   {
     number: "03",
-    title: "DATABASE DESIGN",
-    description: "Designing efficient database schemas, optimizing queries with PostgreSQL, MongoDB and Redis.",
+    title: "DISEÑO DE BASES DE DATOS",
+    description:
+      "Diseñando esquemas de bases de datos eficientes, optimizando consultas con PostgreSQL, MongoDB y Redis.",
     icon: Database,
   },
   {
     number: "04",
     title: "CLOUD & DEVOPS",
-    description: "Deploying applications on AWS, Azure with CI/CD pipelines, Docker and infrastructure as code.",
+    description:
+      "Desplegando aplicaciones en AWS, Azure con pipelines CI/CD, Docker e infraestructura como código.",
     icon: Cloud,
   },
-]
+];
 
 const featuredProjects = [
   {
-    title: "E-Commerce Platform",
+    title: "Plataforma E-Commerce",
     category: "FULL STACK",
-    description: "Complete online store with payment integration, real-time inventory and admin dashboard",
+    description:
+      "Tienda online completa con integración de pagos, inventario en tiempo real y panel de administración",
     image: "/images/project-1.jpg",
     technologies: ["Next.js", "Stripe", "PostgreSQL", "Prisma"],
   },
   {
-    title: "Analytics Dashboard",
+    title: "Dashboard de Analítica",
     category: "WEB APP",
-    description: "Real-time data visualization platform with interactive charts and reports",
+    description:
+      "Plataforma de visualización de datos en tiempo real con gráficos interactivos e informes",
     image: "/images/project-2.jpg",
     technologies: ["React", "D3.js", "Node.js", "MongoDB"],
   },
   {
-    title: "Task Management",
+    title: "Gestión de Tareas",
     category: "MOBILE APP",
-    description: "Collaborative project management tool with real-time updates",
+    description:
+      "Herramienta colaborativa de gestión de proyectos con actualizaciones en tiempo real",
     image: "/images/project-3.jpg",
     technologies: ["React Native", "Firebase", "Redux"],
   },
   {
-    title: "Real-time Chat",
+    title: "Chat en Tiempo Real",
     category: "BACKEND",
-    description: "WebSocket-based messaging application with end-to-end encryption",
+    description:
+      "Aplicación de mensajería basada en WebSocket con cifrado de extremo a extremo",
     image: "/images/project-4.jpg",
     technologies: ["Node.js", "Socket.io", "Redis"],
   },
-]
+];
 
 export default function HomePage() {
   return (
@@ -69,9 +87,18 @@ export default function HomePage() {
       <section className="relative min-h-screen flex flex-col justify-center px-6 lg:px-8 overflow-hidden pt-20">
         {/* Background Elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="circle-decoration w-4 h-4 top-1/4 left-[10%] animate-float" style={{ animationDelay: "0s" }} />
-          <div className="circle-decoration w-6 h-6 top-1/3 right-[15%] animate-float" style={{ animationDelay: "1s" }} />
-          <div className="circle-decoration w-3 h-3 bottom-1/4 left-[20%] animate-float" style={{ animationDelay: "2s" }} />
+          <div
+            className="circle-decoration w-4 h-4 top-1/4 left-[10%] animate-float"
+            style={{ animationDelay: "0s" }}
+          />
+          <div
+            className="circle-decoration w-6 h-6 top-1/3 right-[15%] animate-float"
+            style={{ animationDelay: "1s" }}
+          />
+          <div
+            className="circle-decoration w-3 h-3 bottom-1/4 left-[20%] animate-float"
+            style={{ animationDelay: "2s" }}
+          />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl" />
         </div>
 
@@ -96,18 +123,24 @@ export default function HomePage() {
             {/* Main Heading */}
             <AnimatedSection animation="fade-up" delay={100}>
               <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-none">
-                FULL STACK
+                DESARROLLADOR
                 <br />
-                <span className="gradient-text">DEVELOPER</span>
+                <span className="gradient-text">FULL STACK</span>
               </h1>
             </AnimatedSection>
 
             {/* Description */}
             <AnimatedSection animation="fade-up" delay={200}>
               <p className="mt-8 text-muted-foreground text-lg md:text-xl max-w-2xl leading-relaxed">
-                Hi, I&apos;m <span className="text-foreground font-medium">Mateo Gaviraghi</span>, a passionate 
-                Full Stack Developer from <span className="text-foreground font-medium">Santa Fe, Argentina</span>, 
-                dedicated to creating exceptional digital experiences.
+                Hola, soy{" "}
+                <span className="text-foreground font-medium">
+                  Mateo Gaviraghi
+                </span>
+                , un apasionado Desarrollador Full Stack de{" "}
+                <span className="text-foreground font-medium">
+                  Santa Fe, Argentina
+                </span>
+                , dedicado a crear experiencias digitales excepcionales.
               </p>
             </AnimatedSection>
 
@@ -118,7 +151,7 @@ export default function HomePage() {
                   href="/contact"
                   className="group inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-medium rounded-full transition-all duration-300 hover:bg-primary/90 glow-primary-hover"
                 >
-                  Get In Touch
+                  Contáctame
                   <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
                 <Link
@@ -126,7 +159,7 @@ export default function HomePage() {
                   className="group inline-flex items-center gap-2 px-8 py-4 bg-secondary text-foreground font-medium rounded-full transition-all duration-300 hover:bg-secondary/80 border border-border"
                 >
                   <Play className="w-4 h-4" />
-                  View Projects
+                  Ver Proyectos
                 </Link>
               </div>
             </AnimatedSection>
@@ -135,18 +168,30 @@ export default function HomePage() {
             <AnimatedSection animation="fade-up" delay={400}>
               <div className="mt-16 flex items-center gap-8 md:gap-16">
                 <div className="text-center">
-                  <div className="text-3xl md:text-4xl font-bold text-primary">4+</div>
-                  <div className="text-sm text-muted-foreground mt-1">Years Experience</div>
+                  <div className="text-3xl md:text-4xl font-bold text-primary">
+                    4+
+                  </div>
+                  <div className="text-sm text-muted-foreground mt-1">
+                    Años de Experiencia
+                  </div>
                 </div>
                 <div className="w-px h-12 bg-border" />
                 <div className="text-center">
-                  <div className="text-3xl md:text-4xl font-bold text-primary">50+</div>
-                  <div className="text-sm text-muted-foreground mt-1">Projects Completed</div>
+                  <div className="text-3xl md:text-4xl font-bold text-primary">
+                    50+
+                  </div>
+                  <div className="text-sm text-muted-foreground mt-1">
+                    Proyectos Completados
+                  </div>
                 </div>
                 <div className="w-px h-12 bg-border" />
                 <div className="text-center">
-                  <div className="text-3xl md:text-4xl font-bold text-primary">30+</div>
-                  <div className="text-sm text-muted-foreground mt-1">Happy Clients</div>
+                  <div className="text-3xl md:text-4xl font-bold text-primary">
+                    30+
+                  </div>
+                  <div className="text-sm text-muted-foreground mt-1">
+                    Clientes Satisfechos
+                  </div>
                 </div>
               </div>
             </AnimatedSection>
@@ -169,21 +214,27 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <AnimatedSection animation="fade-up">
             <div className="text-center mb-16">
-              <span className="text-primary text-sm font-medium tracking-wider uppercase">What I Do</span>
+              <span className="text-primary text-sm font-medium tracking-wider uppercase">
+                Lo Que Hago
+              </span>
               <h2 className="text-4xl md:text-6xl font-bold tracking-tight mt-4">
-                SERVICES
+                SERVICIOS
               </h2>
             </div>
           </AnimatedSection>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {services.map((service, index) => {
-              const Icon = service.icon
+              const Icon = service.icon;
               return (
-                <AnimatedSection key={service.number} animation="fade-up" delay={index * 100}>
+                <AnimatedSection
+                  key={service.number}
+                  animation="fade-up"
+                  delay={index * 100}
+                >
                   <div className="group relative bg-card rounded-xl p-8 border border-border hover:border-primary/50 transition-all duration-500 card-hover overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                    
+
                     <div className="flex items-start justify-between mb-8 relative z-10">
                       <span className="inline-flex items-center justify-center w-10 h-7 text-sm font-bold bg-primary text-primary-foreground rounded">
                         {service.number}
@@ -209,7 +260,7 @@ export default function HomePage() {
                     <div className="absolute -bottom-20 -right-20 w-40 h-40 rounded-full bg-primary/5 group-hover:bg-primary/10 transition-colors duration-500" />
                   </div>
                 </AnimatedSection>
-              )
+              );
             })}
           </div>
         </div>
@@ -221,16 +272,18 @@ export default function HomePage() {
           <AnimatedSection animation="fade-up">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
               <div>
-                <span className="text-primary text-sm font-medium tracking-wider uppercase">Portfolio</span>
+                <span className="text-primary text-sm font-medium tracking-wider uppercase">
+                  Portafolio
+                </span>
                 <h2 className="text-4xl md:text-6xl font-bold tracking-tight mt-4">
-                  FEATURED PROJECTS
+                  PROYECTOS DESTACADOS
                 </h2>
               </div>
               <Link
                 href="/projects"
                 className="group inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors font-medium"
               >
-                View All Projects
+                Ver Todos los Proyectos
                 <ArrowUpRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
               </Link>
             </div>
@@ -238,7 +291,11 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {featuredProjects.map((project, index) => (
-              <AnimatedSection key={project.title} animation="fade-up" delay={index * 100}>
+              <AnimatedSection
+                key={project.title}
+                animation="fade-up"
+                delay={index * 100}
+              >
                 <div className="group relative bg-card rounded-xl overflow-hidden border border-border card-hover">
                   <div className="absolute top-4 right-4 z-10">
                     <span className="px-3 py-1 text-xs font-medium bg-background/80 backdrop-blur-sm rounded-full text-foreground border border-border/50">
@@ -278,11 +335,11 @@ export default function HomePage() {
                     <div className="flex items-center gap-4 pt-4 border-t border-border">
                       <span className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer">
                         <Github className="w-4 h-4" />
-                        Code
+                        Código
                       </span>
                       <span className="flex items-center gap-2 text-sm text-primary hover:text-primary/80 transition-colors cursor-pointer">
                         <ExternalLink className="w-4 h-4" />
-                        Live Demo
+                        Demo en Vivo
                       </span>
                       <ArrowUpRight className="w-5 h-5 text-muted-foreground ml-auto opacity-0 group-hover:opacity-100 transition-all duration-300" />
                     </div>
@@ -299,24 +356,26 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-primary/5" />
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <AnimatedSection animation="scale">
-            <span className="text-primary text-sm font-medium tracking-wider uppercase">Start a Project</span>
+            <span className="text-primary text-sm font-medium tracking-wider uppercase">
+              Iniciar un Proyecto
+            </span>
             <h2 className="text-4xl md:text-6xl font-bold tracking-tight mt-4 mb-6">
-              LET&apos;S WORK <span className="gradient-text">TOGETHER</span>
+              TRABAJEMOS <span className="gradient-text">JUNTOS</span>
             </h2>
             <p className="text-muted-foreground text-lg mb-10 max-w-2xl mx-auto">
-              Looking for a developer who can bring your ideas to life? 
-              Let&apos;s create something amazing together.
+              ¿Buscás un desarrollador que pueda dar vida a tus ideas? Creemos
+              algo increíble juntos.
             </p>
             <Link
               href="/contact"
               className="group inline-flex items-center gap-2 px-10 py-5 bg-primary text-primary-foreground text-lg font-medium rounded-full transition-all duration-300 hover:bg-primary/90 glow-primary-hover"
             >
-              Start a Project
+              Iniciar un Proyecto
               <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
           </AnimatedSection>
         </div>
       </section>
     </div>
-  )
+  );
 }

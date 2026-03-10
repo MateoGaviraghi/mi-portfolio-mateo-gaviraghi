@@ -1,8 +1,19 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import { Mail, MapPin, Phone, Github, Linkedin, Twitter, Send, ArrowRight, CheckCircle2, Clock } from "lucide-react"
-import { AnimatedSection } from "@/components/animated-section"
+import { useState } from "react";
+import {
+  Mail,
+  MapPin,
+  Phone,
+  Github,
+  Linkedin,
+  Twitter,
+  Send,
+  ArrowRight,
+  CheckCircle2,
+  Clock,
+} from "lucide-react";
+import { AnimatedSection } from "@/components/animated-section";
 
 const contactInfo = [
   {
@@ -13,17 +24,17 @@ const contactInfo = [
   },
   {
     icon: MapPin,
-    label: "Location",
+    label: "Ubicación",
     value: "Santa Fe, Argentina",
     href: null,
   },
   {
     icon: Phone,
-    label: "Phone",
+    label: "Teléfono",
     value: "+54 342 XXX XXXX",
     href: "tel:+54342XXXXXXX",
   },
-]
+];
 
 const socialLinks = [
   {
@@ -44,7 +55,7 @@ const socialLinks = [
     href: "https://twitter.com",
     username: "@mateogaviraghi",
   },
-]
+];
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -52,42 +63,45 @@ export default function ContactPage() {
     email: "",
     subject: "",
     message: "",
-  })
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [submitted, setSubmitted] = useState(false)
-  const [focusedField, setFocusedField] = useState<string | null>(null)
+  });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [focusedField, setFocusedField] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    setIsSubmitting(true)
-    
-    await new Promise((resolve) => setTimeout(resolve, 1500))
-    
-    setIsSubmitting(false)
-    setSubmitted(true)
-    setFormData({ name: "", email: "", subject: "", message: "" })
-  }
+    e.preventDefault();
+    setIsSubmitting(true);
+
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+
+    setIsSubmitting(false);
+    setSubmitted(true);
+    setFormData({ name: "", email: "", subject: "", message: "" });
+  };
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setFormData((prev) => ({
       ...prev,
       [e.target.name]: e.target.value,
-    }))
-  }
+    }));
+  };
 
   return (
     <div className="pt-28 pb-20 px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <AnimatedSection animation="fade-up" className="text-center mb-20">
-          <span className="text-primary text-sm font-medium tracking-wider uppercase">Contact</span>
+          <span className="text-primary text-sm font-medium tracking-wider uppercase">
+            Contacto
+          </span>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mt-4">
-            GET IN <span className="gradient-text">TOUCH</span>
+            PONETE EN <span className="gradient-text">CONTACTO</span>
           </h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto mt-6 text-pretty">
-            Have a project in mind? Let's work together to bring your ideas to life.
+            ¿Tenés un proyecto en mente? Trabajemos juntos para dar vida a tus
+            ideas.
           </p>
         </AnimatedSection>
 
@@ -95,10 +109,12 @@ export default function ContactPage() {
           {/* Contact Info */}
           <div className="lg:col-span-2 space-y-8">
             <AnimatedSection animation="fade-right">
-              <h2 className="text-2xl font-bold mb-6">Contact Information</h2>
+              <h2 className="text-2xl font-bold mb-6">
+                Información de Contacto
+              </h2>
               <div className="space-y-4">
                 {contactInfo.map((info, index) => {
-                  const Icon = info.icon
+                  const Icon = info.icon;
                   return (
                     <div
                       key={info.label}
@@ -108,7 +124,9 @@ export default function ContactPage() {
                         <Icon className="w-6 h-6 text-primary" />
                       </div>
                       <div>
-                        <p className="text-sm text-muted-foreground">{info.label}</p>
+                        <p className="text-sm text-muted-foreground">
+                          {info.label}
+                        </p>
                         {info.href ? (
                           <a
                             href={info.href}
@@ -121,17 +139,17 @@ export default function ContactPage() {
                         )}
                       </div>
                     </div>
-                  )
+                  );
                 })}
               </div>
             </AnimatedSection>
 
             {/* Social Links */}
             <AnimatedSection animation="fade-right" delay={100}>
-              <h2 className="text-2xl font-bold mb-6">Follow Me</h2>
+              <h2 className="text-2xl font-bold mb-6">Sígueme</h2>
               <div className="space-y-3">
                 {socialLinks.map((social) => {
-                  const Icon = social.icon
+                  const Icon = social.icon;
                   return (
                     <a
                       key={social.label}
@@ -145,11 +163,13 @@ export default function ContactPage() {
                       </div>
                       <div className="flex-1">
                         <p className="font-medium">{social.label}</p>
-                        <p className="text-sm text-muted-foreground">{social.username}</p>
+                        <p className="text-sm text-muted-foreground">
+                          {social.username}
+                        </p>
                       </div>
                       <ArrowRight className="w-5 h-5 text-muted-foreground opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-hover:text-primary transition-all duration-300" />
                     </a>
-                  )
+                  );
                 })}
               </div>
             </AnimatedSection>
@@ -162,14 +182,15 @@ export default function ContactPage() {
                     <div className="w-3 h-3 bg-green-500 rounded-full" />
                     <div className="absolute inset-0 w-3 h-3 bg-green-500 rounded-full animate-ping" />
                   </div>
-                  <span className="font-medium">Available for Work</span>
+                  <span className="font-medium">Disponible para Trabajar</span>
                 </div>
                 <p className="text-muted-foreground text-sm mb-4">
-                  I'm currently open to freelance projects and full-time opportunities.
+                  Actualmente estoy abierto a proyectos freelance y
+                  oportunidades de tiempo completo.
                 </p>
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <Clock className="w-4 h-4" />
-                  <span>Response time: ~24 hours</span>
+                  <span>Tiempo de respuesta: ~24 horas</span>
                 </div>
               </div>
             </AnimatedSection>
@@ -178,23 +199,26 @@ export default function ContactPage() {
           {/* Contact Form */}
           <AnimatedSection animation="fade-left" className="lg:col-span-3">
             <div className="bg-card border border-border rounded-2xl p-8 md:p-10">
-              <h2 className="text-2xl font-bold mb-2">Send a Message</h2>
-              <p className="text-muted-foreground mb-8">Fill out the form below and I'll get back to you soon.</p>
+              <h2 className="text-2xl font-bold mb-2">Enviá un Mensaje</h2>
+              <p className="text-muted-foreground mb-8">
+                Completá el formulario y te responderé pronto.
+              </p>
 
               {submitted ? (
                 <div className="text-center py-12">
                   <div className="w-20 h-20 bg-green-500/10 rounded-full flex items-center justify-center mx-auto mb-6">
                     <CheckCircle2 className="w-10 h-10 text-green-500" />
                   </div>
-                  <h3 className="text-2xl font-bold mb-3">Message Sent!</h3>
+                  <h3 className="text-2xl font-bold mb-3">¡Mensaje Enviado!</h3>
                   <p className="text-muted-foreground mb-8 max-w-sm mx-auto">
-                    Thank you for reaching out. I'll review your message and get back to you within 24 hours.
+                    Gracias por contactarme. Revisaré tu mensaje y te responderé
+                    dentro de las 24 horas.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
                     className="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-foreground font-medium rounded-full hover:bg-secondary/80 transition-colors"
                   >
-                    Send Another Message
+                    Enviar Otro Mensaje
                   </button>
                 </div>
               ) : (
@@ -209,7 +233,7 @@ export default function ContactPage() {
                             : "top-4 text-muted-foreground"
                         }`}
                       >
-                        Your Name
+                        Tu Nombre
                       </label>
                       <input
                         id="name"
@@ -232,7 +256,7 @@ export default function ContactPage() {
                             : "top-4 text-muted-foreground"
                         }`}
                       >
-                        Your Email
+                        Tu Email
                       </label>
                       <input
                         id="email"
@@ -257,7 +281,7 @@ export default function ContactPage() {
                           : "top-4 text-muted-foreground"
                       }`}
                     >
-                      Subject
+                      Asunto
                     </label>
                     <input
                       id="subject"
@@ -281,7 +305,7 @@ export default function ContactPage() {
                           : "top-4 text-muted-foreground"
                       }`}
                     >
-                      Your Message
+                      Tu Mensaje
                     </label>
                     <textarea
                       id="message"
@@ -304,11 +328,11 @@ export default function ContactPage() {
                     {isSubmitting ? (
                       <>
                         <div className="w-5 h-5 border-2 border-primary-foreground/30 border-t-primary-foreground rounded-full animate-spin" />
-                        Sending...
+                        Enviando...
                       </>
                     ) : (
                       <>
-                        Send Message
+                        Enviar Mensaje
                         <Send className="w-5 h-5" />
                       </>
                     )}
@@ -320,5 +344,5 @@ export default function ContactPage() {
         </div>
       </div>
     </div>
-  )
+  );
 }

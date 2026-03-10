@@ -1,63 +1,75 @@
-import { Briefcase, GraduationCap, Award, MapPin, Calendar, ArrowUpRight } from "lucide-react"
-import { AnimatedSection } from "@/components/animated-section"
-import Link from "next/link"
+import {
+  Briefcase,
+  GraduationCap,
+  Award,
+  MapPin,
+  Calendar,
+  ArrowUpRight,
+} from "lucide-react";
+import { AnimatedSection } from "@/components/animated-section";
+import Link from "next/link";
 
 const experiences = [
   {
-    title: "Senior Full Stack Developer",
+    title: "Desarrollador Full Stack Senior",
     company: "Tech Solutions Inc.",
-    location: "Remote",
-    period: "2023 - Present",
-    description: "Leading development of enterprise web applications using React, Next.js, and Node.js. Implemented microservices architecture and improved application performance by 40%.",
+    location: "Remoto",
+    period: "2023 - Presente",
+    description:
+      "Liderando el desarrollo de aplicaciones web empresariales usando React, Next.js y Node.js. Implementé arquitectura de microservicios y mejoré el rendimiento de la aplicación en un 40%.",
     responsibilities: [
-      "Led a team of 5 developers on multiple high-impact projects",
-      "Architected and implemented microservices using Node.js and Docker",
-      "Implemented CI/CD pipelines reducing deployment time by 60%",
-      "Optimized database queries improving response times by 50%",
+      "Lideré un equipo de 5 desarrolladores en múltiples proyectos de alto impacto",
+      "Arquitecté e implementé microservicios usando Node.js y Docker",
+      "Implementé pipelines CI/CD reduciendo el tiempo de despliegue en un 60%",
+      "Optimicé consultas de base de datos mejorando los tiempos de respuesta en un 50%",
     ],
   },
   {
-    title: "Full Stack Developer",
+    title: "Desarrollador Full Stack",
     company: "Digital Agency Pro",
     location: "Buenos Aires, Argentina",
     period: "2022 - 2023",
-    description: "Developed responsive web applications for various clients across different industries. Focused on creating pixel-perfect UIs and seamless user experiences.",
+    description:
+      "Desarrollé aplicaciones web responsivas para varios clientes de diferentes industrias. Enfocado en crear interfaces pixel-perfect y experiencias de usuario fluidas.",
     responsibilities: [
-      "Built 15+ client websites using React and Tailwind CSS",
-      "Integrated payment systems (Stripe, MercadoPago) for e-commerce",
-      "Collaborated with designers to implement complex UI/UX designs",
-      "Maintained and improved existing codebases",
+      "Construí más de 15 sitios web para clientes usando React y Tailwind CSS",
+      "Integré sistemas de pago (Stripe, MercadoPago) para e-commerce",
+      "Colaboré con diseñadores para implementar diseños UI/UX complejos",
+      "Mantuve y mejoré bases de código existentes",
     ],
   },
   {
-    title: "Junior Web Developer",
+    title: "Desarrollador Web Junior",
     company: "StartupX",
     location: "Santa Fe, Argentina",
     period: "2021 - 2022",
-    description: "Started my professional journey building web applications and learning industry best practices in an agile environment.",
+    description:
+      "Comencé mi camino profesional construyendo aplicaciones web y aprendiendo las mejores prácticas de la industria en un entorno ágil.",
     responsibilities: [
-      "Developed frontend features using React and JavaScript",
-      "Participated in daily standups and code reviews",
-      "Learned agile methodologies and version control with Git",
-      "Fixed bugs and improved application stability",
+      "Desarrollé funcionalidades frontend usando React y JavaScript",
+      "Participé en daily standups y revisiones de código",
+      "Aprendí metodologías ágiles y control de versiones con Git",
+      "Corregí bugs y mejoré la estabilidad de la aplicación",
     ],
   },
-]
+];
 
 const education = [
   {
-    title: "Computer Science Degree",
+    title: "Licenciatura en Ciencias de la Computación",
     institution: "Universidad Nacional del Litoral",
     period: "2019 - 2023",
-    description: "Studied computer science fundamentals, algorithms, data structures, software engineering principles, and advanced mathematics.",
+    description:
+      "Estudié fundamentos de ciencias de la computación, algoritmos, estructuras de datos, principios de ingeniería de software y matemáticas avanzadas.",
   },
   {
-    title: "Full Stack Development Bootcamp",
+    title: "Bootcamp de Desarrollo Full Stack",
     institution: "Platzi Academy",
     period: "2021",
-    description: "Intensive 6-month bootcamp covering modern web development technologies including React, Node.js, databases, and cloud deployment.",
+    description:
+      "Bootcamp intensivo de 6 meses cubriendo tecnologías modernas de desarrollo web incluyendo React, Node.js, bases de datos y despliegue en la nube.",
   },
-]
+];
 
 const certifications = [
   {
@@ -73,18 +85,18 @@ const certifications = [
     credential: "META-FE-2022",
   },
   {
-    title: "JavaScript Algorithms & Data Structures",
+    title: "Algoritmos y Estructuras de Datos en JavaScript",
     issuer: "freeCodeCamp",
     year: "2021",
     credential: "FCC-JS-2021",
   },
   {
-    title: "Node.js Backend Developer",
+    title: "Desarrollador Backend con Node.js",
     issuer: "The Odin Project",
     year: "2021",
     credential: "TOP-NODE-2021",
   },
-]
+];
 
 export default function ExperiencePage() {
   return (
@@ -92,12 +104,14 @@ export default function ExperiencePage() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <AnimatedSection animation="fade-up" className="text-center mb-20">
-          <span className="text-primary text-sm font-medium tracking-wider uppercase">My Journey</span>
+          <span className="text-primary text-sm font-medium tracking-wider uppercase">
+            Mi Trayectoria
+          </span>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mt-4">
-            MY <span className="gradient-text">EXPERIENCE</span>
+            MI <span className="gradient-text">EXPERIENCIA</span>
           </h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto mt-6 text-pretty">
-            My professional journey and educational background
+            Mi trayectoria profesional y formación académica
           </p>
         </AnimatedSection>
 
@@ -109,8 +123,10 @@ export default function ExperiencePage() {
                 <Briefcase className="w-7 h-7 text-primary" />
               </div>
               <div>
-                <h2 className="text-2xl md:text-3xl font-bold">Work Experience</h2>
-                <p className="text-muted-foreground">Where I've worked</p>
+                <h2 className="text-2xl md:text-3xl font-bold">
+                  Experiencia Laboral
+                </h2>
+                <p className="text-muted-foreground">Dónde he trabajado</p>
               </div>
             </div>
           </AnimatedSection>
@@ -129,7 +145,7 @@ export default function ExperiencePage() {
                   <div className="relative pl-8 md:pl-20">
                     {/* Timeline Dot */}
                     <div className="absolute left-0 md:left-8 top-0 w-4 h-4 bg-primary rounded-full -translate-x-1/2 ring-4 ring-background" />
-                    
+
                     <div className="bg-card border border-border rounded-2xl p-6 md:p-8 card-hover">
                       <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 mb-6">
                         <div>
@@ -137,9 +153,13 @@ export default function ExperiencePage() {
                             <Calendar className="w-4 h-4" />
                             {exp.period}
                           </span>
-                          <h3 className="text-xl md:text-2xl font-bold">{exp.title}</h3>
+                          <h3 className="text-xl md:text-2xl font-bold">
+                            {exp.title}
+                          </h3>
                           <div className="flex items-center gap-2 text-muted-foreground mt-1">
-                            <span className="font-medium text-foreground">{exp.company}</span>
+                            <span className="font-medium text-foreground">
+                              {exp.company}
+                            </span>
                             <span>•</span>
                             <div className="flex items-center gap-1">
                               <MapPin className="w-3 h-3" />
@@ -149,7 +169,9 @@ export default function ExperiencePage() {
                         </div>
                       </div>
 
-                      <p className="text-muted-foreground mb-6">{exp.description}</p>
+                      <p className="text-muted-foreground mb-6">
+                        {exp.description}
+                      </p>
 
                       <div className="space-y-2">
                         {exp.responsibilities.map((resp, respIndex) => (
@@ -158,7 +180,9 @@ export default function ExperiencePage() {
                             className="flex items-start gap-3 text-sm"
                           >
                             <ArrowUpRight className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                            <span className="text-muted-foreground">{resp}</span>
+                            <span className="text-muted-foreground">
+                              {resp}
+                            </span>
                           </div>
                         ))}
                       </div>
@@ -180,23 +204,31 @@ export default function ExperiencePage() {
                   <GraduationCap className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="text-2xl md:text-3xl font-bold">Education</h2>
-                  <p className="text-muted-foreground">Where I studied</p>
+                  <h2 className="text-2xl md:text-3xl font-bold">Educación</h2>
+                  <p className="text-muted-foreground">Dónde estudié</p>
                 </div>
               </div>
             </AnimatedSection>
 
             <div className="space-y-6">
               {education.map((edu, index) => (
-                <AnimatedSection key={index} animation="fade-up" delay={index * 100}>
+                <AnimatedSection
+                  key={index}
+                  animation="fade-up"
+                  delay={index * 100}
+                >
                   <div className="bg-card border border-border rounded-2xl p-6 card-hover">
                     <span className="inline-flex items-center gap-2 text-sm text-primary font-medium mb-3">
                       <Calendar className="w-4 h-4" />
                       {edu.period}
                     </span>
                     <h3 className="text-xl font-bold mb-1">{edu.title}</h3>
-                    <p className="text-muted-foreground mb-3">{edu.institution}</p>
-                    <p className="text-muted-foreground text-sm">{edu.description}</p>
+                    <p className="text-muted-foreground mb-3">
+                      {edu.institution}
+                    </p>
+                    <p className="text-muted-foreground text-sm">
+                      {edu.description}
+                    </p>
                   </div>
                 </AnimatedSection>
               ))}
@@ -211,22 +243,32 @@ export default function ExperiencePage() {
                   <Award className="w-7 h-7 text-primary" />
                 </div>
                 <div>
-                  <h2 className="text-2xl md:text-3xl font-bold">Certifications</h2>
-                  <p className="text-muted-foreground">What I've earned</p>
+                  <h2 className="text-2xl md:text-3xl font-bold">
+                    Certificaciones
+                  </h2>
+                  <p className="text-muted-foreground">Lo que he obtenido</p>
                 </div>
               </div>
             </AnimatedSection>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {certifications.map((cert, index) => (
-                <AnimatedSection key={index} animation="fade-up" delay={index * 100}>
+                <AnimatedSection
+                  key={index}
+                  animation="fade-up"
+                  delay={index * 100}
+                >
                   <div className="bg-card border border-border rounded-2xl p-6 text-center card-hover group">
                     <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-colors duration-300">
                       <Award className="w-7 h-7 text-primary" />
                     </div>
                     <h3 className="font-bold mb-1">{cert.title}</h3>
-                    <p className="text-muted-foreground text-sm mb-2">{cert.issuer}</p>
-                    <span className="text-primary text-sm font-medium">{cert.year}</span>
+                    <p className="text-muted-foreground text-sm mb-2">
+                      {cert.issuer}
+                    </p>
+                    <span className="text-primary text-sm font-medium">
+                      {cert.year}
+                    </span>
                   </div>
                 </AnimatedSection>
               ))}
@@ -240,16 +282,17 @@ export default function ExperiencePage() {
             <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-primary/5" />
             <div className="relative z-10">
               <h2 className="text-2xl md:text-4xl font-bold mb-4">
-                Want to work together?
+                ¿Querés trabajar juntos?
               </h2>
               <p className="text-muted-foreground text-lg mb-8 max-w-md mx-auto">
-                I'm always open to new opportunities and exciting projects
+                Siempre estoy abierto a nuevas oportunidades y proyectos
+                emocionantes
               </p>
               <Link
                 href="/contact"
                 className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-medium rounded-full transition-all duration-300 hover:bg-primary/90 glow-primary-hover"
               >
-                Get In Touch
+                Contáctame
                 <ArrowUpRight className="w-5 h-5" />
               </Link>
             </div>
@@ -257,5 +300,5 @@ export default function ExperiencePage() {
         </AnimatedSection>
       </div>
     </div>
-  )
+  );
 }

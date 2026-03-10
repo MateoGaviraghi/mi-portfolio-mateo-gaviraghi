@@ -1,21 +1,28 @@
-import Link from "next/link"
-import { Github, Linkedin, Twitter, Mail, ArrowUpRight, Heart } from "lucide-react"
+import Link from "next/link";
+import {
+  Github,
+  Linkedin,
+  Twitter,
+  Mail,
+  ArrowUpRight,
+  Heart,
+} from "lucide-react";
 
 const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About" },
-  { href: "/projects", label: "Projects" },
-  { href: "/skills", label: "Skills" },
-  { href: "/experience", label: "Experience" },
-  { href: "/contact", label: "Contact" },
-]
+  { href: "/", label: "Inicio" },
+  { href: "/about", label: "Sobre Mí" },
+  { href: "/projects", label: "Proyectos" },
+  { href: "/skills", label: "Habilidades" },
+  { href: "/experience", label: "Experiencia" },
+  { href: "/contact", label: "Contacto" },
+];
 
 const socialLinks = [
   { icon: Github, href: "https://github.com", label: "GitHub" },
   { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
   { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
   { icon: Mail, href: "mailto:mateo.gaviraghi@email.com", label: "Email" },
-]
+];
 
 export function Footer() {
   return (
@@ -29,12 +36,12 @@ export function Footer() {
               MATEO<span className="text-primary">.</span>
             </Link>
             <p className="mt-4 text-muted-foreground max-w-md">
-              Full Stack Developer from Argentina, passionate about creating 
-              exceptional digital experiences and robust web applications.
+              Desarrollador Full Stack de Argentina, apasionado por crear
+              experiencias digitales excepcionales y aplicaciones web robustas.
             </p>
             <div className="flex items-center gap-4 mt-6">
               {socialLinks.map((social) => {
-                const Icon = social.icon
+                const Icon = social.icon;
                 return (
                   <a
                     key={social.label}
@@ -46,14 +53,14 @@ export function Footer() {
                   >
                     <Icon className="w-5 h-5" />
                   </a>
-                )
+                );
               })}
             </div>
           </div>
 
           {/* Navigation */}
           <div>
-            <h3 className="font-bold mb-4">Navigation</h3>
+            <h3 className="font-bold mb-4">Navegación</h3>
             <ul className="space-y-3">
               {navLinks.map((link) => (
                 <li key={link.href}>
@@ -71,12 +78,12 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="font-bold mb-4">Get In Touch</h3>
+            <h3 className="font-bold mb-4">Contacto</h3>
             <ul className="space-y-3 text-muted-foreground">
               <li>Santa Fe, Argentina</li>
               <li>
-                <a 
-                  href="mailto:mateo.gaviraghi@email.com" 
+                <a
+                  href="mailto:mateo.gaviraghi@email.com"
                   className="hover:text-foreground transition-colors"
                 >
                   mateo.gaviraghi@email.com
@@ -87,7 +94,7 @@ export function Footer() {
               href="/contact"
               className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 bg-primary text-primary-foreground text-sm font-medium rounded-full hover:bg-primary/90 transition-colors"
             >
-              Start a Project
+              Iniciar un Proyecto
               <ArrowUpRight className="w-4 h-4" />
             </Link>
           </div>
@@ -96,13 +103,15 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="py-6 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Mateo Gaviraghi. All rights reserved.
+            &copy; {new Date().getFullYear()} Mateo Gaviraghi. Todos los
+            derechos reservados.
           </p>
           <p className="text-sm text-muted-foreground flex items-center gap-1">
-            Made with <Heart className="w-4 h-4 text-primary fill-primary" /> in Argentina
+            Hecho con <Heart className="w-4 h-4 text-primary fill-primary" /> en
+            Argentina
           </p>
         </div>
       </div>
     </footer>
-  )
+  );
 }
